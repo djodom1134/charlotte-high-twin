@@ -2,7 +2,7 @@
 
 An interior and exterior 3D model of Charlotte High School in Punta Gorda, Florida, with a viewer that runs in the browser.
 
-![Courtyard](docs/courtyard.jpg)
+![A 15-second flight through the twin: laser survey points become the campus, then the courtyard, halls, gym, cutaway floors, stadium and dusk](docs/tour.gif)
 
 ## Open it
 
